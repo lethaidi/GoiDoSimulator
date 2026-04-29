@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Wall
+  - SitPoint
+  - "H\u1ED9i tr\u01B0\u1EDDng r\xF9a"
+  - Customer
+  - Water
+  - "Nh\xE0 H\u1ECDc D2"
+  - "Th\u01B0 Vi\u1EC7n"
+  - "Nh\xE0 H\u1ECDc A3"
+  - Outside
+  - ATL
+  - HTR
+  - Khoa KHTN
+  - "Tr\u01B0\u1EDDng CNTT"
+  - Martin
+  - "T\xF2a nh\xE0 B1"
+  - "Vi\u1EC7n CNSH"
+  - "Tr\u01B0\u1EDDng N\xF4ng Nghi\u1EC7p"
+  - "Tr\u01B0\u1EDDng Kinh T\u1EBF"
+  - CallBut
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Wall
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
